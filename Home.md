@@ -1,3 +1,3 @@
 Welcome to the Classic-Brawl wiki!
 
-> Packets info
+Here you can get information on stuff about the server.
